@@ -67,10 +67,10 @@ namespace DevTracker
             }
         }
 
-        // Setiap class turunan WAJIB menentukan status kontraknya sendiri
+        
         public abstract string ContractStatus { get; }
 
-        // Bisa di-override oleh class turunan
+       
         public virtual string GetInfo()
         {
             return DevName + " (" + ContractStatus + ")";

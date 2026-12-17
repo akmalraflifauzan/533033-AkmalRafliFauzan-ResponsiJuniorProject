@@ -8,7 +8,6 @@ namespace DevTracker
 
     public partial class Form1 : Form
     {
-
         private readonly string connString =
             "Host=localhost;Port=5432;Username=postgres;Password=postgres;Database=responsi533033";
         private string sql = "";

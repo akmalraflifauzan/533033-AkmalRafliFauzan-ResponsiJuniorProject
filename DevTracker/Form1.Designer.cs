@@ -193,7 +193,7 @@
             dgvDevelopers.Location = new Point(19, 466);
             dgvDevelopers.Name = "dgvDevelopers";
             dgvDevelopers.RowHeadersWidth = 62;
-            dgvDevelopers.Size = new Size(717, 238);
+            dgvDevelopers.Size = new Size(1024, 238);
             dgvDevelopers.TabIndex = 15;
             dgvDevelopers.CellClick += dgvDevelopers_CellClick;
             // 
@@ -240,7 +240,7 @@
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 721);
+            ClientSize = new Size(1077, 721);
             Controls.Add(pictureBox1);
             Controls.Add(label10);
             Controls.Add(label9);
