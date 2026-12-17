@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
             btnInsert = new Button();
             btnUpdate = new Button();
             btnDelete = new Button();
@@ -44,14 +45,19 @@
             nudFeatures = new NumericUpDown();
             nudBugs = new NumericUpDown();
             dgvDevelopers = new DataGridView();
+            label8 = new Label();
+            label9 = new Label();
+            label10 = new Label();
+            pictureBox1 = new PictureBox();
             ((System.ComponentModel.ISupportInitialize)nudFeatures).BeginInit();
             ((System.ComponentModel.ISupportInitialize)nudBugs).BeginInit();
             ((System.ComponentModel.ISupportInitialize)dgvDevelopers).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
             // 
             // btnInsert
             // 
-            btnInsert.Location = new Point(22, 323);
+            btnInsert.Location = new Point(19, 380);
             btnInsert.Name = "btnInsert";
             btnInsert.Size = new Size(112, 34);
             btnInsert.TabIndex = 0;
@@ -61,7 +67,7 @@
             // 
             // btnUpdate
             // 
-            btnUpdate.Location = new Point(256, 323);
+            btnUpdate.Location = new Point(253, 380);
             btnUpdate.Name = "btnUpdate";
             btnUpdate.Size = new Size(112, 34);
             btnUpdate.TabIndex = 1;
@@ -71,7 +77,7 @@
             // 
             // btnDelete
             // 
-            btnDelete.Location = new Point(472, 323);
+            btnDelete.Location = new Point(469, 380);
             btnDelete.Name = "btnDelete";
             btnDelete.Size = new Size(112, 34);
             btnDelete.TabIndex = 2;
@@ -82,25 +88,27 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(78, 41);
+            label1.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label1.Location = new Point(75, 98);
             label1.Name = "label1";
-            label1.Size = new Size(154, 25);
+            label1.Size = new Size(166, 25);
             label1.TabIndex = 3;
             label1.Text = "DEVELOPER DATA";
             // 
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(78, 197);
+            label2.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label2.Location = new Point(75, 254);
             label2.Name = "label2";
-            label2.Size = new Size(186, 25);
+            label2.Size = new Size(198, 25);
             label2.TabIndex = 4;
             label2.Text = "PERFORMANCE DATA";
             // 
             // label3
             // 
             label3.AutoSize = true;
-            label3.Location = new Point(78, 83);
+            label3.Location = new Point(75, 140);
             label3.Name = "label3";
             label3.Size = new Size(145, 25);
             label3.TabIndex = 5;
@@ -109,7 +117,7 @@
             // label4
             // 
             label4.AutoSize = true;
-            label4.Location = new Point(78, 121);
+            label4.Location = new Point(75, 178);
             label4.Name = "label4";
             label4.Size = new Size(117, 25);
             label4.TabIndex = 6;
@@ -118,7 +126,7 @@
             // label5
             // 
             label5.AutoSize = true;
-            label5.Location = new Point(78, 160);
+            label5.Location = new Point(75, 217);
             label5.Name = "label5";
             label5.Size = new Size(132, 25);
             label5.TabIndex = 7;
@@ -127,7 +135,7 @@
             // label6
             // 
             label6.AutoSize = true;
-            label6.Location = new Point(78, 237);
+            label6.Location = new Point(75, 294);
             label6.Name = "label6";
             label6.Size = new Size(118, 25);
             label6.TabIndex = 8;
@@ -136,7 +144,7 @@
             // label7
             // 
             label7.AutoSize = true;
-            label7.Location = new Point(78, 271);
+            label7.Location = new Point(75, 328);
             label7.Name = "label7";
             label7.Size = new Size(96, 25);
             label7.TabIndex = 9;
@@ -144,7 +152,7 @@
             // 
             // tbDevName
             // 
-            tbDevName.Location = new Point(256, 77);
+            tbDevName.Location = new Point(253, 134);
             tbDevName.Name = "tbDevName";
             tbDevName.Size = new Size(182, 31);
             tbDevName.TabIndex = 10;
@@ -152,7 +160,7 @@
             // cbProject
             // 
             cbProject.FormattingEnabled = true;
-            cbProject.Location = new Point(256, 118);
+            cbProject.Location = new Point(253, 175);
             cbProject.Name = "cbProject";
             cbProject.Size = new Size(182, 33);
             cbProject.TabIndex = 11;
@@ -160,21 +168,21 @@
             // cbContract
             // 
             cbContract.FormattingEnabled = true;
-            cbContract.Location = new Point(256, 157);
+            cbContract.Location = new Point(253, 214);
             cbContract.Name = "cbContract";
             cbContract.Size = new Size(182, 33);
             cbContract.TabIndex = 12;
             // 
             // nudFeatures
             // 
-            nudFeatures.Location = new Point(256, 235);
+            nudFeatures.Location = new Point(253, 292);
             nudFeatures.Name = "nudFeatures";
             nudFeatures.Size = new Size(180, 31);
             nudFeatures.TabIndex = 13;
             // 
             // nudBugs
             // 
-            nudBugs.Location = new Point(256, 272);
+            nudBugs.Location = new Point(253, 329);
             nudBugs.Name = "nudBugs";
             nudBugs.Size = new Size(180, 31);
             nudBugs.TabIndex = 14;
@@ -182,18 +190,61 @@
             // dgvDevelopers
             // 
             dgvDevelopers.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvDevelopers.Location = new Point(22, 373);
+            dgvDevelopers.Location = new Point(19, 466);
             dgvDevelopers.Name = "dgvDevelopers";
             dgvDevelopers.RowHeadersWidth = 62;
-            dgvDevelopers.Size = new Size(717, 274);
+            dgvDevelopers.Size = new Size(717, 238);
             dgvDevelopers.TabIndex = 15;
             dgvDevelopers.CellClick += dgvDevelopers_CellClick;
+            // 
+            // label8
+            // 
+            label8.AutoSize = true;
+            label8.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label8.Location = new Point(19, 438);
+            label8.Name = "label8";
+            label8.Size = new Size(242, 25);
+            label8.TabIndex = 16;
+            label8.Text = "TEAM PERFORMANCE LIST";
+            // 
+            // label9
+            // 
+            label9.AutoSize = true;
+            label9.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label9.Location = new Point(316, 9);
+            label9.Name = "label9";
+            label9.Size = new Size(133, 25);
+            label9.TabIndex = 17;
+            label9.Text = "DEV TRACKER";
+            // 
+            // label10
+            // 
+            label10.AutoSize = true;
+            label10.Font = new Font("Segoe UI", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label10.Location = new Point(227, 34);
+            label10.Name = "label10";
+            label10.Size = new Size(302, 25);
+            label10.TabIndex = 18;
+            label10.Text = "Developer Team Performance Tracker";
+            // 
+            // pictureBox1
+            // 
+            pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
+            pictureBox1.Location = new Point(19, 9);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(150, 75);
+            pictureBox1.TabIndex = 19;
+            pictureBox1.TabStop = false;
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 680);
+            ClientSize = new Size(800, 721);
+            Controls.Add(pictureBox1);
+            Controls.Add(label10);
+            Controls.Add(label9);
+            Controls.Add(label8);
             Controls.Add(dgvDevelopers);
             Controls.Add(nudBugs);
             Controls.Add(nudFeatures);
@@ -216,6 +267,7 @@
             ((System.ComponentModel.ISupportInitialize)nudFeatures).EndInit();
             ((System.ComponentModel.ISupportInitialize)nudBugs).EndInit();
             ((System.ComponentModel.ISupportInitialize)dgvDevelopers).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -238,5 +290,9 @@
         private NumericUpDown nudFeatures;
         private NumericUpDown nudBugs;
         private DataGridView dgvDevelopers;
+        private Label label8;
+        private Label label9;
+        private Label label10;
+        private PictureBox pictureBox1;
     }
 }
